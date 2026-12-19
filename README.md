@@ -1,8 +1,8 @@
 # SPECIAL REPOSITORY TO PUBLISH ORIGINAL SCHEMATICS BY HERU H
 
-This repository is for publishing original schematics of audio power amplifiers
-and analog audio signal processors those designed by Heru Himawan T.L. You are
-welcomed to freely download the schematics.
+This repository is provided for publishing original schematics of audio power
+amplifiers and analog audio signal processors those designed by Heru 
+Himawan T.L. You are welcomed to freely download the schematics.
 
 ## License
 
