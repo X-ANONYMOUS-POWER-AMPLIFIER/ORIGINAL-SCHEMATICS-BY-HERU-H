@@ -1,3 +1,3 @@
 all schematics have been deleted !
 
-I dont want to share with the losers !
+I don't want to share anything with the losers !
